@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Profile</h1>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>Enter Your Information</h2>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="  ">
+                </div>
+                <div class="form-group">
+                    <label for="job-title">Job Title</label>
+                    <input type="text" id="job-title" placeholder=" ">
+                </div>
+                <div class="form-group">
+                    <label for="bio">Bio</label>
+                    <textarea id="bio" placeholder=" "></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="fav-color">Card Color</label>
+                    <input type="color" id="fav-color" value="#ffffff">
+                </div>
+                <button id="generate-btn">Generate Profile Card</button>
+            </div>
+            
+            <div class="card-section">
+                <div class="preview-section">
+                    <h2> Preview</h2>
+                    <div class="profile-card new-preview-card" style="background-color: #f0f0f0;">
+                        <h3 id="preview-name"> </h3>
+                        <p id="preview-job">  </p>
+                    </div>
+                </div>
+
+                <div class="generated-section">
+                    <h2>Your Profile Card</h2>
+                    <div class="profile-card final-card">
+                        <h3 id="final-name"></h3>
+                        <p id="final-job"></p>
+                        <p id="final-bio"></p>
+                        <div class="likes-container">
+                            <span class="heart-icon">❤️</span>
+                            <span class="like-text">Like</span>
+                        </div>
+                        <p class="like-count">0 likes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
